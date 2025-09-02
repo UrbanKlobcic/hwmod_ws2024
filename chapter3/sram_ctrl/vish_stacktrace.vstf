@@ -1,0 +1,23 @@
+# Current time Thu Aug 21 21:30:50 2025
+# ModelSim - Intel FPGA Edition Stack Trace
+# Program = vish
+# Id = "2020.1"
+# Version = "2020.02"
+# Date = "Feb 28 2020"
+# Platform = win32pe
+
+Exception c0000005 has occurred at address 0062f3c6. Traceback:
+# 0    0x0062f3c6: 'WinMain + 0xd6036'
+# 1    0x006dc4a0: 'WinMain + 0x183110'
+# 2    0x0060841f: 'WinMain + 0xaf08f'
+# 3    0x00606028: 'WinMain + 0xacc98'
+# 4    0x00602486: 'WinMain + 0xa90f6'
+# 5    0x005efd5c: 'WinMain + 0x969cc'
+# 6    0x006437d5: 'WinMain + 0xea445'
+# 7    0x00643417: 'WinMain + 0xea087'
+# 8    0x004e4edf: 'mti_strlen + 0x3687f'
+# 9    0x004f7329: 'EnumDispProc + 0x17a9'
+# 10   0x6adf39f1: 'TclNREvalObjv + 0x3e1'
+StackWalk failed 299
+# End of Stack Trace
+

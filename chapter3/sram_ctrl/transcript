@@ -1,0 +1,25 @@
+# vsim sram_ctrl_tb -nowlflock -msgmode both 
+# vsim sram_ctrl_tb -nowlflock -msgmode both 
+# Start time: 23:12:54 on Aug 23,2025
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.sram_ctrl_pkg
+# Loading work.sram_pkg
+# Loading work.test_sequence_pkg
+# Loading work.math_pkg(body)
+# Loading work.sram_ctrl_tb(tb)
+# Loading work.sram(beh)
+# Loading work.sram_ctrl(arch)
+#  run -all
+# ** Fatal: (vsim-3420) Array lengths do not match. Left is 20 (19 downto 0). Right is 21 (20 downto 0).
+#    Time: 30 ns  Iteration: 2  Process: /sram_ctrl_tb/sram_ctrl_inst/comb File: src/sram_ctrl.vhd
+# Fatal error in Process comb at src/sram_ctrl.vhd line 113
+# 
+# HDL call sequence:
+# Stopped at src/sram_ctrl.vhd 113 Process comb
+# 
+# quit
+# End time: 23:12:54 on Aug 23,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 0

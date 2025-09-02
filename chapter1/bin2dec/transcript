@@ -1,0 +1,24 @@
+# vsim bin2dec_tb -nowlflock -msgmode both 
+# vsim bin2dec_tb -nowlflock -msgmode both 
+# Start time: 14:38:06 on Aug 11,2025
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading ieee.math_real(body)
+# Loading work.math_pkg(body)
+# Loading work.bin2dec_pkg
+# Loading work.bin2dec_tb(tb)
+# Loading work.bin2dec(rtl)
+#  run -all
+# ** Note: 00000000 -> dec=0  bcd=000000000000
+#    Time: 1 ns  Iteration: 0  Instance: /bin2dec_tb
+# ** Note: 00000101 -> dec=5  bcd=010100000000
+#    Time: 2 ns  Iteration: 0  Instance: /bin2dec_tb
+# ** Note: 11011011 -> dec=219  bcd=100100010010
+#    Time: 3 ns  Iteration: 0  Instance: /bin2dec_tb
+# ** Note: 11111111 -> dec=255  bcd=010101010010
+#    Time: 4 ns  Iteration: 0  Instance: /bin2dec_tb
+# quit
+# End time: 14:38:06 on Aug 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

@@ -1,0 +1,20 @@
+# vsim alu_tb -nowlflock -msgmode both 
+# vsim alu_tb -nowlflock -msgmode both 
+# Start time: 00:22:11 on Aug 11,2025
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading ieee.math_real(body)
+# Loading work.math_pkg(body)
+# Loading work.alu_pkg
+# Loading work.alu_tb(tb)
+# Loading work.alu(arch)
+#  run -all
+# ** Note: a = 00000000000000000000000000000101
+#  b = 00000000000000000000000000000101
+# r = 00000000000000000000000000000000 z = 1
+#    Time: 1 ns  Iteration: 0  Instance: /alu_tb
+# quit
+# End time: 00:22:12 on Aug 11,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

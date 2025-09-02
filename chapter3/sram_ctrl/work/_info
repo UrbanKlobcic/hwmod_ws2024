@@ -1,0 +1,405 @@
+m255
+K4
+z2
+!s11e vcom 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/urban/Desktop/urban/tu_wien/additional/digital_design_and_computer_architecture/preparatory_course_hw_mod/hwmod_ws2024/chapter3/sram_ctrl
+Pmath_pkg
+!i122 529
+Z1 w1746479504
+R0
+Z2 8../../lib/math/src/math_pkg.vhd
+Z3 F../../lib/math/src/math_pkg.vhd
+l0
+L2 1
+Vmlgz8Ha97hKngdmW4Il4P1
+!s100 SMUkQ^86hQci3V_S9j@^K1
+Z4 OV;C;2020.1;71
+33
+b1
+Z5 !s110 1756811097
+!i10b 1
+Z6 !s108 1756811097.000000
+Z7 !s90 -O0|-check_synthesis|-2008|-work|work|-suppress|1236|../../lib/math/src/math_pkg.vhd|
+Z8 !s107 ../../lib/math/src/math_pkg.vhd|
+!i113 1
+Z9 o-suppress 1236 -O0 -check_synthesis -2008 -work work
+Z10 tExplicit 1 CvgOpt 0
+Bbody
+Z11 DPx4 work 8 math_pkg 0 22 mlgz8Ha97hKngdmW4Il4P1
+!i122 529
+l0
+L11 1
+V6i<cYN=lXmI[Ic@:h8F`z0
+!s100 CYQLI4Ci@5U5[oa]<Y2_M1
+R4
+33
+R5
+!i10b 1
+R6
+R7
+R8
+!i113 1
+R9
+R10
+Esequence_fsm
+Z12 w1755782208
+Z13 DPx4 work 17 test_sequence_pkg 0 22 2Mno3>ilMG9NZ35Q`]e_=0
+Z14 DPx4 work 13 sram_ctrl_pkg 0 22 G0_2V:m^Pe1V7_fY4`2SZ0
+Z15 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z16 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z17 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 533
+R0
+Z18 8src/sequence_fsm.vhd
+Z19 Fsrc/sequence_fsm.vhd
+l0
+L8 1
+VhHMGDog62eJn`5ULARAS^1
+!s100 jkIboJA936FVVKjBfgFn:1
+R4
+33
+Z20 !s110 1756811098
+!i10b 1
+Z21 !s108 1756811098.000000
+Z22 !s90 -O0|-check_synthesis|-2008|-work|work|-suppress|1236|src/sequence_fsm.vhd|
+Z23 !s107 src/sequence_fsm.vhd|
+!i113 1
+R9
+R10
+Abeh
+R13
+R14
+R15
+R16
+R17
+Z24 DEx4 work 12 sequence_fsm 0 22 hHMGDog62eJn`5ULARAS^1
+!i122 533
+l27
+L25 20
+VezRO07OTEA4mF?D;AlblW0
+!s100 d0njoY:?[AA>WLJGCoz[F3
+R4
+33
+R20
+!i10b 1
+R21
+R22
+R23
+!i113 1
+R9
+R10
+Esram
+Z25 w1755856811
+Z26 DPx4 work 8 sram_pkg 0 22 HYc<XPFILPWZc<I=?CNA<0
+R14
+R15
+R16
+R17
+!i122 536
+R0
+Z27 8tb/sram.vhd
+Z28 Ftb/sram.vhd
+l0
+L8 1
+VPcDTOU2]j6]mI1;Q3[G_P2
+!s100 F@4NVL6`2ZSHZ4TQM:BgO0
+R4
+33
+R20
+!i10b 1
+R21
+Z29 !s90 -O0|-check_synthesis|-2008|-work|work|-suppress|1236|tb/sram.vhd|
+Z30 !s107 tb/sram.vhd|
+!i113 1
+R9
+R10
+Abeh
+R26
+R14
+R15
+R16
+R17
+Z31 DEx4 work 4 sram 0 22 PcDTOU2]j6]mI1;Q3[G_P2
+!i122 536
+l37
+L20 87
+V5>h?U8zA=<6WM1;I^Q9nj1
+!s100 `S3QFjoRVLfQ^ocSnmzel1
+R4
+33
+R20
+!i10b 1
+R21
+R29
+R30
+!i113 1
+R9
+R10
+Esram_ctrl
+Z32 w1756811094
+R14
+R11
+R15
+R16
+R17
+!i122 534
+R0
+Z33 8src/sram_ctrl.vhd
+Z34 Fsrc/sram_ctrl.vhd
+l0
+L8 1
+VX5kekA<GXeM^lIOIRLd5h1
+!s100 1ciT3;9HhAhQAJ0ai0jCh3
+R4
+33
+R20
+!i10b 1
+R21
+Z35 !s90 -O0|-check_synthesis|-2008|-work|work|-suppress|1236|src/sram_ctrl.vhd|
+Z36 !s107 src/sram_ctrl.vhd|
+!i113 1
+R9
+R10
+Aarch
+R14
+R11
+R15
+R16
+R17
+Z37 DEx4 work 9 sram_ctrl 0 22 X5kekA<GXeM^lIOIRLd5h1
+!i122 534
+l63
+L34 141
+V`mCK^kMmYXRg[H44N8feX0
+!s100 KA3N3FEZi>R2zjQD5ZCeb1
+R4
+33
+R20
+!i10b 1
+R21
+R35
+R36
+!i113 1
+R9
+R10
+Psram_ctrl_pkg
+R15
+R16
+R17
+!i122 531
+Z38 w1746479503
+R0
+8src/sram_ctrl_pkg.vhd
+Fsrc/sram_ctrl_pkg.vhd
+l0
+L5 1
+VG0_2V:m^Pe1V7_fY4`2SZ0
+!s100 cZg6>0`4e]1;1I^8@U6eX1
+R4
+33
+R5
+!i10b 1
+R6
+!s90 -O0|-check_synthesis|-2008|-work|work|-suppress|1236|src/sram_ctrl_pkg.vhd|
+!s107 src/sram_ctrl_pkg.vhd|
+!i113 1
+R9
+R10
+Esram_ctrl_tb
+Z39 w1755804640
+R13
+R26
+R14
+R15
+R16
+R17
+!i122 537
+R0
+Z40 8tb/sram_ctrl_tb.vhd
+Z41 Ftb/sram_ctrl_tb.vhd
+l0
+L9 1
+VVI^goeRhHM]fS:@iKSGfg0
+!s100 C;OW<g^ObdmWdQbaN<R4Z2
+R4
+33
+R20
+!i10b 1
+R21
+Z42 !s90 -O0|-check_synthesis|-2008|-work|work|-suppress|1236|tb/sram_ctrl_tb.vhd|
+Z43 !s107 tb/sram_ctrl_tb.vhd|
+!i113 1
+R9
+R10
+Atb
+R11
+R37
+R31
+R13
+R26
+R14
+R15
+R16
+R17
+DEx4 work 12 sram_ctrl_tb 0 22 VI^goeRhHM]fS:@iKSGfg0
+!i122 537
+l28
+L12 121
+VAX>MRTTh6I>5dXdS;KcZ`0
+!s100 QmJo6H4e@Acb[zGO=ch4?2
+R4
+33
+R20
+!i10b 1
+R21
+R42
+R43
+!i113 1
+R9
+R10
+Psram_pkg
+R14
+R15
+R16
+R17
+!i122 535
+R38
+R0
+8tb/sram_pkg.vhd
+Ftb/sram_pkg.vhd
+l0
+L7 1
+VHYc<XPFILPWZc<I=?CNA<0
+!s100 hWEIUfdP7:PFXBMhO7d2B3
+R4
+33
+R20
+!i10b 1
+R21
+!s90 -O0|-check_synthesis|-2008|-work|work|-suppress|1236|tb/sram_pkg.vhd|
+!s107 tb/sram_pkg.vhd|
+!i113 1
+R9
+R10
+Ptest_sequence_pkg
+R15
+R14
+R16
+R17
+!i122 532
+R38
+R0
+8src/test_sequence_pkg.vhd
+Fsrc/test_sequence_pkg.vhd
+l0
+L4 1
+V2Mno3>ilMG9NZ35Q`]e_=0
+!s100 HF9TQ@BbCPzIaL`?8]Sa73
+R4
+33
+R5
+!i10b 1
+R6
+!s90 -O0|-check_synthesis|-2008|-work|work|-suppress|1236|src/test_sequence_pkg.vhd|
+!s107 src/test_sequence_pkg.vhd|
+!i113 1
+R9
+R10
+Etop
+Z44 w1746479505
+R16
+R17
+!i122 538
+R0
+8../../lib/top/src/top.vhd
+F../../lib/top/src/top.vhd
+l0
+L4 1
+VB>_j^g<Q^W::amo:c[>NR0
+!s100 E6P8W3:9zUXd<ABUHgB7K2
+R4
+33
+Z45 !s110 1756811099
+!i10b 1
+Z46 !s108 1756811099.000000
+!s90 -O0|-check_synthesis|-2008|-work|work|-suppress|1236|../../lib/top/src/top.vhd|
+!s107 ../../lib/top/src/top.vhd|
+!i113 1
+R9
+R10
+Atop_arch
+R24
+R11
+R37
+Z47 DEx4 work 3 top 0 22 B>_j^g<Q^W::amo:c[>NR0
+R13
+R14
+Z48 DPx4 work 8 util_pkg 0 22 U[4:OTM3e?RQoW]Q:0XSP3
+R15
+R16
+R17
+!i122 539
+Z49 8top_arch.vhd
+Z50 Ftop_arch.vhd
+l15
+Z51 L9 64
+Z52 V?6[lV4`bP0d2Nk4LM@oUO0
+Z53 !s100 <H90F<bIO=0h=ek_4TabI2
+R4
+33
+R45
+!i10b 1
+R46
+Z54 !s90 -O0|-check_synthesis|-2008|-work|work|-suppress|1236|top_arch.vhd|
+Z55 !s107 top_arch.vhd|
+!i113 1
+R9
+R10
+Putil_pkg
+R16
+R17
+!i122 530
+R44
+R0
+Z56 8../../lib/util/src/util_pkg.vhd
+Z57 F../../lib/util/src/util_pkg.vhd
+l0
+L5 1
+VU[4:OTM3e?RQoW]Q:0XSP3
+!s100 E@G;dBJfSVQ61PSm<7La01
+R4
+33
+b1
+R5
+!i10b 1
+R6
+Z58 !s90 -O0|-check_synthesis|-2008|-work|work|-suppress|1236|../../lib/util/src/util_pkg.vhd|
+Z59 !s107 ../../lib/util/src/util_pkg.vhd|
+!i113 1
+R9
+R10
+Bbody
+R48
+R16
+R17
+!i122 530
+l0
+L29 1
+Vo^@>zUfZ:IZBg>_0^7N<f3
+!s100 z:o:NmfOKaeWAN80S;aA^3
+R4
+33
+R5
+!i10b 1
+R6
+R58
+R59
+!i113 1
+R9
+R10

@@ -1,0 +1,5 @@
+vector adder (demos1): 
+
+signal sum : std_ulogic_vector(8 downto 0);
+for i in 0 to 2**a'length-1 loop
+assert to_integer(unsigned(sum)) = i+j report "FAIL! Expected " & to_string(i+j) & " but got " & to_string(to_integer(unsigned(sum)));

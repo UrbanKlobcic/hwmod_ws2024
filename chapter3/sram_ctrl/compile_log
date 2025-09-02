@@ -1,0 +1,137 @@
+** Warning: (vlib-34) Library already exists at "work".
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+Start time: 13:04:57 on Sep 02,2025
+vcom -O0 -check_synthesis -2008 -work work -suppress 1236 ../../lib/math/src/math_pkg.vhd 
+-- Loading package STANDARD
+-- Compiling package math_pkg
+-- Compiling package body math_pkg
+-- Loading package math_pkg
+End time: 13:04:57 on Sep 02,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+Start time: 13:04:57 on Sep 02,2025
+vcom -O0 -check_synthesis -2008 -work work -suppress 1236 ../../lib/util/src/util_pkg.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling package util_pkg
+-- Compiling package body util_pkg
+-- Loading package util_pkg
+End time: 13:04:57 on Sep 02,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+Start time: 13:04:57 on Sep 02,2025
+vcom -O0 -check_synthesis -2008 -work work -suppress 1236 src/sram_ctrl_pkg.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling package sram_ctrl_pkg
+End time: 13:04:57 on Sep 02,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+Start time: 13:04:57 on Sep 02,2025
+vcom -O0 -check_synthesis -2008 -work work -suppress 1236 src/test_sequence_pkg.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package sram_ctrl_pkg
+-- Compiling package test_sequence_pkg
+End time: 13:04:57 on Sep 02,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+Start time: 13:04:58 on Sep 02,2025
+vcom -O0 -check_synthesis -2008 -work work -suppress 1236 src/sequence_fsm.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package sram_ctrl_pkg
+-- Loading package test_sequence_pkg
+-- Compiling entity sequence_fsm
+-- Compiling architecture beh of sequence_fsm
+End time: 13:04:58 on Sep 02,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+Start time: 13:04:58 on Sep 02,2025
+vcom -O0 -check_synthesis -2008 -work work -suppress 1236 src/sram_ctrl.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package math_pkg
+-- Loading package sram_ctrl_pkg
+-- Compiling entity sram_ctrl
+-- Compiling architecture arch of sram_ctrl
+** Warning: src/sram_ctrl.vhd(107): (vcom-1272) Length of type "word_addr_t" is 20; length of operand is 21.
+** Warning: src/sram_ctrl.vhd(113): (vcom-1272) Length of expected is 20; length of actual is 21.
+End time: 13:04:58 on Sep 02,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 2
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+Start time: 13:04:58 on Sep 02,2025
+vcom -O0 -check_synthesis -2008 -work work -suppress 1236 tb/sram_pkg.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package sram_ctrl_pkg
+-- Compiling package sram_pkg
+End time: 13:04:58 on Sep 02,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+Start time: 13:04:58 on Sep 02,2025
+vcom -O0 -check_synthesis -2008 -work work -suppress 1236 tb/sram.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package sram_ctrl_pkg
+-- Loading package sram_pkg
+-- Compiling entity sram
+-- Compiling architecture beh of sram
+End time: 13:04:58 on Sep 02,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0, Suppressed Warnings: 1
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+Start time: 13:04:58 on Sep 02,2025
+vcom -O0 -check_synthesis -2008 -work work -suppress 1236 tb/sram_ctrl_tb.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package sram_ctrl_pkg
+-- Loading package sram_pkg
+-- Loading package test_sequence_pkg
+-- Compiling entity sram_ctrl_tb
+-- Compiling architecture tb of sram_ctrl_tb
+-- Loading entity sram
+-- Loading package math_pkg
+-- Loading entity sram_ctrl
+End time: 13:04:58 on Sep 02,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+Start time: 13:04:59 on Sep 02,2025
+vcom -O0 -check_synthesis -2008 -work work -suppress 1236 ../../lib/top/src/top.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Compiling entity top
+End time: 13:04:59 on Sep 02,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+Model Technology ModelSim - Intel FPGA Edition vcom 2020.1 Compiler 2020.02 Feb 28 2020
+Start time: 13:04:59 on Sep 02,2025
+vcom -O0 -check_synthesis -2008 -work work -suppress 1236 top_arch.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Loading package util_pkg
+-- Loading package sram_ctrl_pkg
+-- Loading package test_sequence_pkg
+-- Compiling architecture top_arch of top
+-- Loading entity top
+-- Loading package math_pkg
+-- Loading entity sram_ctrl
+-- Loading entity sequence_fsm
+End time: 13:04:59 on Sep 02,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
